@@ -113,7 +113,7 @@ export default function Home() {
 
       {/* floating contact pill */}
       <a
-        href="/contact"
+        href="/Contact"
         className="fixed right-4 bottom-6 md:right-8 md:bottom-8 rounded-full px-4 py-2 border border-white/30 bg-black/30 backdrop-blur-md hover:bg-white/10 transition"
       >
         Let’s talk →
