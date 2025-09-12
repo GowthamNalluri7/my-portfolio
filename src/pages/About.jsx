@@ -84,7 +84,7 @@ export default function About() {
 
           <div className="mt-6 flex gap-3">
             <a
-              href="/Teja_Resume.pdf"
+              href="/Gowtham_Resume.pdf"
               target="_blank"
               className="bg-white text-black px-4 py-2 rounded-full text-sm shadow hover:-translate-y-0.5 transition"
             >
