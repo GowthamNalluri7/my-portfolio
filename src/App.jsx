@@ -5,6 +5,7 @@ import Projects from "./pages/Projects.jsx";
 import Experience from "./pages/Experience.jsx";
 import Contact from "./pages/Contact.jsx";
 import Galaxy from "./components/Galaxy.jsx";
+import { Link } from "react-router-dom";
 
 export default function App() {
   const linkBase = "px-4 py-2 rounded-md transition-colors";
@@ -16,7 +17,10 @@ export default function App() {
       {/* nav */}
       <header className="sticky top-0 backdrop-blur-md bg-black/30 z-10">
         <nav className="mx-auto max-w-6xl flex items-center justify-between py-3 px-4">
-          <div className="text-xl font-semibold tracking-wide">Gowtham.dev</div>
+          {/* <div className="text-xl font-semibold tracking-wide">Gowtham.dev</div> */}
+          <Link to="/" className="font-bold hover:text-indigo-300 transition">
+            Gowtham.dev
+          </Link>
           <div className="flex gap-2 text-sm">
             <NavLink
               to="/"

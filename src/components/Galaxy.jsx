@@ -25,7 +25,7 @@ export default function Galaxy() {
     mount.appendChild(renderer.domElement);
 
     // Create a spiral galaxy-ish particle cloud
-    const particles = 8000;
+    const particles = 12000;
     const geometry = new THREE.BufferGeometry();
     const positions = new Float32Array(particles * 3);
     const colors = new Float32Array(particles * 3);
